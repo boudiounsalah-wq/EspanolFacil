@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123c35"><title>Español Fácil</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="brand">🇪🇸 Español Fácil</div><div class="sub">الإسبانية من الصفر حتى B2 · نطق إسبانيا</div></header>
+<nav><button class="tab active" data-tab="home">الرئيسية</button><button class="tab" data-tab="lessons">الدروس</button><button class="tab" data-tab="words">الكلمات</button><button class="tab" data-tab="quiz">اختبار</button></nav>
+<main>
+<section id="home" class="panel show"><div class="hero"><span class="tag">Castellano · España</span><h1>تعلم الإسبانية خطوة بخطوة</h1><p>شرح بالدارجة، أمثلة من الحياة اليومية، ونطق إسباني من مدريد.</p><button class="primary" onclick="showTab('lessons')">ابدأ أول درس</button></div><div class="stats"><div><b id="doneCount">0</b><small>دروس مكتملة</small></div><div><b> A0 → B2 </b><small>المستويات</small></div><div><b>🇪🇸</b><small>لكنة إسبانيا</small></div></div><h2>مسار التعلم</h2><div class="levels"><span>A0 البداية</span><span>A1 مبتدئ</span><span>A2 أساسي</span><span>B1 متوسط</span><span>B2 متقدم</span></div><p class="note">النطق الصوتي يحتاج اتصالاً أو أصواتاً إسبانية مثبتة في هاتفك. الدروس والكلمات تعمل دون إنترنت بعد فتح التطبيق أول مرة.</p></section>
+<section id="lessons" class="panel"><h2>الدروس</h2><div id="lessonList"></div><article id="lessonDetail" class="card hidden"></article></section>
+<section id="words" class="panel"><h2>قاموس صغير</h2><input id="searchWord" placeholder="قلب على كلمة..." oninput="renderWords()"><div id="wordList"></div></section>
+<section id="quiz" class="panel"><h2>اختبر راسك</h2><div class="card"><p id="question">كيفاش نقولو «صباح الخير» بالإسبانية؟</p><div id="answers"></div><p id="feedback"></p><button class="primary" onclick="nextQuestion()">السؤال التالي</button></div></section>
+</main><footer>Español Fácil · تعلم يومياً 15 دقيقة</footer><script src="app.js"></script></body></html>

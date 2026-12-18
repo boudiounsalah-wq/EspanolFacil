@@ -1,0 +1,11 @@
+{
+  "name": "Español Fácil",
+  "short_name": "Español Fácil",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f6f3",
+  "theme_color": "#123c35",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": []
+}

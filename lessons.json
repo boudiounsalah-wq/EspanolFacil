@@ -1,0 +1,197 @@
+[
+  {
+    "level": "A0",
+    "title": "التحية والتعارف",
+    "body": "Hola = سلام. Buenos días = صباح الخير. Buenas tardes = مساء الخير. Me llamo… = سميتي… ¿Cómo te llamas? = شنو سميتك؟",
+    "example": "Hola, me llamo Ahmed. ¿Y tú?",
+    "translation": "سلام، سميتي أحمد. ونتا؟",
+    "words": [
+      [
+        "Hola",
+        "سلام"
+      ],
+      [
+        "Buenos días",
+        "صباح الخير"
+      ],
+      [
+        "Buenas tardes",
+        "مساء الخير"
+      ],
+      [
+        "Buenas noches",
+        "مساء الخير / تصبح على خير"
+      ],
+      [
+        "Gracias",
+        "شكراً"
+      ]
+    ]
+  },
+  {
+    "level": "A0",
+    "title": "تقديم النفس",
+    "body": "Soy marroquí = أنا مغربي. Vivo en Marruecos = ساكن فالمغرب. Trabajo en una central térmica = كنخدم فمحطة حرارية.",
+    "example": "Me llamo Ahmed y trabajo en una central eléctrica.",
+    "translation": "سميتي أحمد وكنخدم فمحطة لإنتاج الكهرباء.",
+    "words": [
+      [
+        "Soy",
+        "أنا أكون"
+      ],
+      [
+        "Vivo",
+        "أسكن"
+      ],
+      [
+        "Trabajo",
+        "أعمل"
+      ],
+      [
+        "Marroquí",
+        "مغربي"
+      ],
+      [
+        "Central eléctrica",
+        "محطة كهربائية"
+      ]
+    ]
+  },
+  {
+    "level": "A1",
+    "title": "الفعل SER و ESTAR",
+    "body": "SER كنستعملوه للهوية والصفة الدائمة: Soy técnico = أنا تقني. ESTAR للحالة والمكان: Estoy cansado = أنا عيان؛ Estoy en Madrid = أنا فمدريد.",
+    "example": "Soy marroquí, pero estoy en España.",
+    "translation": "أنا مغربي، ولكن أنا فإسبانيا.",
+    "words": [
+      [
+        "Soy",
+        "أنا أكون (SER)"
+      ],
+      [
+        "Estoy",
+        "أنا أكون/حالة (ESTAR)"
+      ],
+      [
+        "Es",
+        "هو/هي يكون"
+      ],
+      [
+        "Está",
+        "هو/هي يوجد أو حالته"
+      ]
+    ]
+  },
+  {
+    "level": "A1",
+    "title": "السؤال والاتجاهات",
+    "body": "¿Dónde está…? = فين كاين…؟ ¿Cuánto cuesta? = بشحال؟ ¿Puede ayudarme? = واش ممكن تعاونّي؟",
+    "example": "Perdone, ¿dónde está la estación?",
+    "translation": "سمح ليا، فين كاينة المحطة؟",
+    "words": [
+      [
+        "Dónde",
+        "أين"
+      ],
+      [
+        "Cuánto",
+        "كم"
+      ],
+      [
+        "Cerca",
+        "قريب"
+      ],
+      [
+        "Lejos",
+        "بعيد"
+      ],
+      [
+        "A la derecha",
+        "على اليمين"
+      ]
+    ]
+  },
+  {
+    "level": "A2",
+    "title": "الماضي القريب",
+    "body": "He trabajado = خدمت. He vivido = عشت. كنستعملو haber + اسم المفعول باش نهضرو على تجربة أو حدث مرتبط بالحاضر.",
+    "example": "Hoy he trabajado ocho horas.",
+    "translation": "اليوم خدمت ثمانية السوايع.",
+    "words": [
+      [
+        "Hoy",
+        "اليوم"
+      ],
+      [
+        "Ayer",
+        "البارح"
+      ],
+      [
+        "He trabajado",
+        "لقد عملت"
+      ],
+      [
+        "Esta semana",
+        "هذا الأسبوع"
+      ]
+    ]
+  },
+  {
+    "level": "B1",
+    "title": "التعبير عن الرأي",
+    "body": "Creo que… = كنظن أن… En mi opinión… = في نظري… Estoy de acuerdo = متافق. No estoy de acuerdo = ما متافقش.",
+    "example": "En mi opinión, la seguridad es lo más importante.",
+    "translation": "في نظري، السلامة هي أهم حاجة.",
+    "words": [
+      [
+        "Creo que",
+        "أعتقد أن"
+      ],
+      [
+        "En mi opinión",
+        "في رأيي"
+      ],
+      [
+        "De acuerdo",
+        "متفق"
+      ],
+      [
+        "Sin embargo",
+        "ومع ذلك"
+      ]
+    ]
+  },
+  {
+    "level": "B2",
+    "title": "التواصل المهني",
+    "body": "Me encargo de la supervisión del turno = أنا مسؤول على مراقبة الوردية. Hay una avería en la bomba = كاين عطب فالمضخة. Debemos detener el equipo por seguridad = خاصنا نوقفو المعدة لأسباب السلامة.",
+    "example": "La temperatura de la sala de control es demasiado alta.",
+    "translation": "درجة الحرارة فقاعة المراقبة مرتفعة بزاف.",
+    "words": [
+      [
+        "Avería",
+        "عطب"
+      ],
+      [
+        "Bomba",
+        "مضخة"
+      ],
+      [
+        "Caldera",
+        "مرجل / chaudière"
+      ],
+      [
+        "Turbina",
+        "توربين"
+      ],
+      [
+        "Sala de control",
+        "قاعة المراقبة"
+      ],
+      [
+        "Seguridad",
+        "السلامة"
+      ]
+    ]
+  }
+]
